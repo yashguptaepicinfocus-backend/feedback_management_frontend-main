@@ -1,0 +1,15 @@
+django framework
+Django - full stack(Frontend + Backend)
+RDMS = Table wala(Postgres SQL, MySQL, sqlite3)
+Arch - MVT (Model - View - Template)
+Model - Datatable ka Table
+View Uss table ko use kar sakte hai 
+
+
+def home(self, request):
+    return render("htmlpage.html", request)
+
+
+    
+Template Folder - Html page
+Static Folder - css js images
